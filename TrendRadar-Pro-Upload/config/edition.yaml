@@ -1,0 +1,18 @@
+# 只影响新版每日简报。主配置的通知开关、渠道和发送窗口仍然生效。
+enabled: true
+daily_limit: 16
+watch_limit: 32
+daily_push: true
+after: "09:00"
+open_once: true
+media: true
+feeds: [bbc-zh, dwzh, cna, st, bbcnews, guardian, ft, dw, aj, bbcworld]
+bili:
+  follow: true
+  uids: []
+  hub: "https://rsshub.app"
+  hot: true
+  personal: true
+  topics: [AI, 科技, 财经, 国际, 汽车, 足球与体育, 社会]
+  local_ai: false
+  model: ""
